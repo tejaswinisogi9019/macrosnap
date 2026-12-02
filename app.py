@@ -21,8 +21,8 @@ from prompts import (
 MODEL_NAME = "gemini-3.1-flash-lite"
 
 st.set_page_config(
-    page_title="StudySnap AI",
-    page_icon="📚",
+    page_title="AI Vision Chatbot",
+    page_icon="👁️",
     layout="centered",
 )
 
